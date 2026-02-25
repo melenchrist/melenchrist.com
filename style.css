@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(to bottom, #f5f0e6, #ffffff);
+    color: #333333;
+}
+
+/* MENU */
+nav {
+    background-color: #333333;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #c9a227;
+}
+
+/* TITRES */
+h1 {
+    text-align: center;
+    color: #c9a227;
+    margin-top: 40px;
+}
+
+h2 {
+    color: #c9a227;
+}
+
+/* CONTENU */
+.contenu {
+    width: 80%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* BOUTONS */
+.bouton {
+    display: inline-block;
+    background-color: #c9a227;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.bouton:hover {
+    background-color: #a6821d;
+}
+
+/* IMAGES */
+img {
+    width: 300px;
+    border-radius: 15px;
+    margin: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
